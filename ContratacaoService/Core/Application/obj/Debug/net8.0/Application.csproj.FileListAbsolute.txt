@@ -1,0 +1,11 @@
+C:\Bruno\rep\SeguroSolution\ContratacaoService\Core\Application\bin\Debug\net8.0\Application.deps.json
+C:\Bruno\rep\SeguroSolution\ContratacaoService\Core\Application\bin\Debug\net8.0\Application.dll
+C:\Bruno\rep\SeguroSolution\ContratacaoService\Core\Application\bin\Debug\net8.0\Application.pdb
+C:\Bruno\rep\SeguroSolution\ContratacaoService\Core\Application\obj\Debug\net8.0\Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Bruno\rep\SeguroSolution\ContratacaoService\Core\Application\obj\Debug\net8.0\Application.AssemblyInfoInputs.cache
+C:\Bruno\rep\SeguroSolution\ContratacaoService\Core\Application\obj\Debug\net8.0\Application.AssemblyInfo.cs
+C:\Bruno\rep\SeguroSolution\ContratacaoService\Core\Application\obj\Debug\net8.0\Application.csproj.CoreCompileInputs.cache
+C:\Bruno\rep\SeguroSolution\ContratacaoService\Core\Application\obj\Debug\net8.0\Application.dll
+C:\Bruno\rep\SeguroSolution\ContratacaoService\Core\Application\obj\Debug\net8.0\refint\Application.dll
+C:\Bruno\rep\SeguroSolution\ContratacaoService\Core\Application\obj\Debug\net8.0\Application.pdb
+C:\Bruno\rep\SeguroSolution\ContratacaoService\Core\Application\obj\Debug\net8.0\ref\Application.dll

@@ -1,0 +1,11 @@
+C:\Bruno\rep\SeguroSolution\PropostaService\Core\Domain\bin\Debug\net8.0\Domain.deps.json
+C:\Bruno\rep\SeguroSolution\PropostaService\Core\Domain\bin\Debug\net8.0\Domain.dll
+C:\Bruno\rep\SeguroSolution\PropostaService\Core\Domain\bin\Debug\net8.0\Domain.pdb
+C:\Bruno\rep\SeguroSolution\PropostaService\Core\Domain\obj\Debug\net8.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Bruno\rep\SeguroSolution\PropostaService\Core\Domain\obj\Debug\net8.0\Domain.AssemblyInfoInputs.cache
+C:\Bruno\rep\SeguroSolution\PropostaService\Core\Domain\obj\Debug\net8.0\Domain.AssemblyInfo.cs
+C:\Bruno\rep\SeguroSolution\PropostaService\Core\Domain\obj\Debug\net8.0\Domain.csproj.CoreCompileInputs.cache
+C:\Bruno\rep\SeguroSolution\PropostaService\Core\Domain\obj\Debug\net8.0\Domain.dll
+C:\Bruno\rep\SeguroSolution\PropostaService\Core\Domain\obj\Debug\net8.0\refint\Domain.dll
+C:\Bruno\rep\SeguroSolution\PropostaService\Core\Domain\obj\Debug\net8.0\Domain.pdb
+C:\Bruno\rep\SeguroSolution\PropostaService\Core\Domain\obj\Debug\net8.0\ref\Domain.dll
